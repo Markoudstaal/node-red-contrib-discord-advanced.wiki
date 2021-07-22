@@ -1,0 +1,7 @@
+- [[Home]]
+- [[Installation and setup]]
+- Nodes
+  - [[discordMessage]]
+  - [[discordSendMessage]]
+  - [[discordDeleteMessage]]
+  - [[discordClient]]
