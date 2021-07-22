@@ -18,6 +18,7 @@ All these features are packed into 4 nodes:
 * discordDeleteMessage
 * discordClient
 
+To find out how to setup the nodes in Node-RED you can head over to the [installation and setup](https://github.com/Markoudstaal/node-red-contrib-discord-advanced/wiki/Installation-and-setup) page.
 ## Support
 This WIKI will provide most of the documentation needed to setup and use the nodes. If after reading the WIKI you still need support you can find me on [this Discord server](https://discord.gg/HPva4sjezt).
 
