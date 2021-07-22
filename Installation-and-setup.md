@@ -14,8 +14,12 @@ To setup this package you'll need a token for your BOT. To find out how to get a
 
 ### Entering your token
 To enter your token, drag any of the Discord nodes onto your flow. Then double-click on it. You'll see the following:
+
 [[/images/setup/enter-token.PNG|Token config entry]]
+
 Press the edit button on the right to add a new token. The following windows will open:
+
 [[/images/setup/enter-token-2.PNG|Token config entry]]
+
 Here you can enter your token in the first field and give it a name in the second. After pressing 'Add' in the top right this token will become available for all discord nodes you add to your flow after. Therefore you only need to enter the token once.
 
