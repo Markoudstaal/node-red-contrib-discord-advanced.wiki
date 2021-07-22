@@ -1,4 +1,7 @@
 - [[Home]]
+  - [Support](https://github.com/Markoudstaal/node-red-contrib-discord-advanced/wiki#support)
+  - [Issues](https://github.com/Markoudstaal/node-red-contrib-discord-advanced/wiki#issues)
+  - [Feature requests](https://github.com/Markoudstaal/node-red-contrib-discord-advanced/wiki#feature-requests)
 - [[Installation and setup]]
 - Nodes
   - [[discordMessage]]
