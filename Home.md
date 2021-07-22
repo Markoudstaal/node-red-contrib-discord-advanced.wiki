@@ -3,7 +3,6 @@ Welcome to the node-red-contrib-discord-advanced wiki!
 This package is based on node-red-contrib-discord by Joris vd Donk which can be found [here](https://github.com/jorisvddonk/node-red-contrib-discord). That package hasn't been updated in a while and is lacking in a few features. Therefore this advanced package has been created to provide a more up-to-date and feature packed node library.
 
 This package allows you to interact with Discord in Node-RED. It works by using [DiscordJS](https://discord.js.org/#/) and has the following actions build in:
-
 * Receive messages from any Discord servers your BOT is in.
 * Send messages in a specific channel.
 * Send private messages to users.
@@ -11,3 +10,9 @@ This package allows you to interact with Discord in Node-RED. It works by using 
 * Edit messages in a channel.
 * Delete messages in a channel.
 * Allow full control over the BOT by access of the DiscordJS client.
+
+All these features are packed into 4 nodes:
+* discordMessage
+* discordSendMessage
+* discordDeleteMessage
+* discordClient
