@@ -1,3 +1,4 @@
+## Introduction
 Welcome to the node-red-contrib-discord-advanced wiki!
 
 This package is based on node-red-contrib-discord by Joris vd Donk which can be found [here](https://github.com/jorisvddonk/node-red-contrib-discord). That package hasn't been updated in a while and is lacking in a few features. Therefore this advanced package has been created to provide a more up-to-date and feature packed node library.
@@ -16,3 +17,12 @@ All these features are packed into 4 nodes:
 * discordSendMessage
 * discordDeleteMessage
 * discordClient
+
+## Support
+This WIKI will provide most of the documentation needed to setup and use the nodes. If after reading the WIKI you still need support you can find me on [this Discord server](https://discord.gg/HPva4sjezt).
+
+## Issues
+Issues can also be reported via the [Discord server](https://discord.gg/HPva4sjezt) but it's preferably done via the GitHub Issues which can be found [here](https://github.com/Markoudstaal/node-red-contrib-discord-advanced/issues).
+
+## Feature requests
+Feature requests are very welcome and they can be submitted via the [Discord server](https://discord.gg/HPva4sjezt) too.
