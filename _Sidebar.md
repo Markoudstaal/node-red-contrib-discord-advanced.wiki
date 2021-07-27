@@ -5,6 +5,5 @@
 - [[Installation and setup]]
 - Nodes
   - [[discordMessage]]
-  - [[discordSendMessage]]
-  - [[discordDeleteMessage]]
+  - [[discordMessageManager]]
   - [[discordClient]]
