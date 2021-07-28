@@ -21,6 +21,7 @@ These are all the inputs this node takes. Below are specifc examples for use cas
 | `msg.attachment` | String |  | A location to an attachment. Can be online by URL or in the local filesystem. |
 | `msg.timedelay` | Number | | The time in milliseconds to wait before deleting a message. |
 <br/>
+
 ## Sending a message to a channel
 To send messages to a Discord channel these variables are required:
 | Input | Type | Options | Description |
