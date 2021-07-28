@@ -1,1 +1,66 @@
-This page will be filled with documentation on this node soon.
+## Introduction
+
+The discordMessageManager provides multiple ways to interact with messages in Discord. The current features are:
+* Send messages to a Discord Channel.
+* Send private messages to users.
+* Edit messages in Discord Channels.
+* Delete messages in Discord Channels.
+* Add attachments to messages.
+
+Currently it's not possible to edit or delete private messages. Nor is it possible to add an attachment to a message when editing it.
+
+## Inputs
+These are all the inputs this node takes. Below are specifc examples for use cases which also shows what variables are required for that action.
+| Input | Type | Options | Description |
+| --- | --- | --- | -- |
+| `msg.action` |  String | create, edit and delete | The action you wish to perform. When not set create is default. |
+| `msg.payload` | String | | The string you wish to send or the new content of a message when editing. | 
+| `msg.channel` | String or Object | | The channel ID or a channel Object that contains the ID. Required when sending, editing or deleting in a channel. |
+| `msg.user` | String or Object | | The user ID or a user Object that contains the ID. Required when sending a message to a user. |
+| `msg.message` | String or Object | | The message ID or a message Object that contains the ID. Required when editing or deleting a message. |
+| `msg.attachment` | String |  | A location to an attachment. Can be online by URL or in the local filesystem. |
+| `msg.timedelay` | Number | | The time in milliseconds to wait before deleting a message. |
+<br/>
+## Sending a message to a channel
+To send messages to a Discord channel these variables are required:
+| Input | Type | Options | Description |
+| --- | --- | --- | -- |
+| `msg.payload` | String | | The content you wish to send. | 
+| `msg.channel` | String or Object | | The channel ID or a channel Object that contains the ID. Required when sending, editing or deleting in a channel. |
+
+The following variable is optional:
+| Input | Type | Options | Description |
+| --- | --- | --- | -- |
+| `msg.attachment` | String |  | A location to an attachment. Can be online by URL or in the local filesystem. |
+<br/>
+
+## Sending a message to a user
+To send private messages to a user the following variables are required:
+| Input | Type | Options | Description |
+| --- | --- | --- | -- |
+| `msg.payload` | String | | The content you wish to send. | 
+| `msg.user` | String or Object | | The user ID or a user Object that contains the ID. Required when sending a message to a user. |
+
+The following variable is optional:
+| Input | Type | Options | Description |
+| --- | --- | --- | -- |
+| `msg.attachment` | String |  | A location to an attachment. Can be online by URL or in the local filesystem. |
+<br/>
+
+## Editing a message in a Discord channel
+Editing messages is currently only possible in channel, so it's not possible for private messages. The required variables are:
+| Input | Type | Options | Description |
+| --- | --- | --- | -- |
+| `msg.payload` | String | | The new content of the message. | 
+| `msg.channel` | String or Object | | The channel ID or a channel Object of the channel where the message is. |
+| `msg.message` | String or Object | | The message ID or a message Object of the message you wish to delete. |
+
+It's currently not possible to add an attachment when editing a message.
+<br/>
+
+## Deleting a message in a Discord channel
+Deleting messages is currently only possible in channel, so it's not possible for private messages. The required variables are:
+| Input | Type | Options | Description |
+| --- | --- | --- | -- | 
+| `msg.channel` | String or Object | | The channel ID or a channel Object of the channel where the message is. |
+| `msg.message` | String or Object | | The message ID or a message Object of the message you wish to delete. |
