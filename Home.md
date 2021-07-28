@@ -12,7 +12,7 @@ This package allows you to interact with Discord in Node-RED. It works by using 
 * Delete messages in a channel.
 * Allow full control over the BOT by access of the DiscordJS client.
 
-All these features are packed into 4 nodes:
+All these features are packed into 3 nodes:
 * [discordMessage](https://github.com/Markoudstaal/node-red-contrib-discord-advanced/wiki/discordMessage)
 * [discordMessageManager](https://github.com/Markoudstaal/node-red-contrib-discord-advanced/wiki/discordMessageManager)
 * [discordClient](https://github.com/Markoudstaal/node-red-contrib-discord-advanced/wiki/discordClient)
