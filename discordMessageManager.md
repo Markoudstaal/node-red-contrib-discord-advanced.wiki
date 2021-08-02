@@ -14,10 +14,11 @@ These are all the inputs this node takes. Below are specifc examples for use cas
 | Input | Type | Options | Description |
 | --- | --- | --- | --- |
 | `msg.action` |  String | create, edit and delete | The action you wish to perform. When not set create is default. |
-| `msg.payload` | String | | The string you wish to send or the new content of a message when editing. | 
+| `msg.payload` | String or Object | | The string you wish to send or the new content of a message when editing. Or an embed Object. | 
 | `msg.channel` | String or Object | | The channel ID or a channel Object that contains the ID. Required when sending, editing or deleting in a channel. |
 | `msg.user` | String or Object | | The user ID or a user Object that contains the ID. Required when sending a message to a user. |
 | `msg.message` | String or Object | | The message ID or a message Object that contains the ID. Required when editing or deleting a message. |
+| `msg.embed` | Boolean | | Whether the message being sent or edited is an embed. |
 | `msg.attachment` | String |  | A location to an attachment. Can be online by URL or in the local filesystem. |
 | `msg.timedelay` | Number | | The time in milliseconds to wait before deleting a message. |
 <br/>
@@ -48,6 +49,14 @@ The following variable is optional:
 | `msg.attachment` | String | A location to an attachment. Can be online by URL or in the local filesystem. |
 <br/>
 
+## Sending an embed message
+To send embeds you can follow the same procedure as sending a message to a channel or user. However the following changes are required:
+| Input | Type | Description |
+| --- | --- | --- |
+| `msg.payload` | Object | This needs to be an embed Object. Find out how to create this [here](https://v12.discordjs.guide/popular-topics/embeds.html#using-an-embed-object). |
+| `msg.embed` | Boolean | This needs to be set to `true`. |
+<br/>
+
 ## Editing a message in a Discord channel
 Editing messages is currently only possible in channel, so it's not possible for private messages. The required variables are:
 | Input | Type |  Description |
@@ -58,6 +67,14 @@ Editing messages is currently only possible in channel, so it's not possible for
 | `msg.message` | String or Object | The message ID or a message Object of the message you wish to delete. |
 
 It's currently not possible to add an attachment when editing a message.
+<br/>
+
+## Editing embeds
+To edit an existing embed message or change a normal message into an embed, follow the same procedure as shown above with normal message editing. However the following changes are required:
+| Input | Type | Description |
+| --- | --- | --- |
+| `msg.payload` | Object | This needs to be an embed Object. Find out how to create this [here](https://v12.discordjs.guide/popular-topics/embeds.html#using-an-embed-object). |
+| `msg.embed` | Boolean | This needs to be set to `true`. |
 <br/>
 
 ## Deleting a message in a Discord channel
