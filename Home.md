@@ -15,6 +15,7 @@ This package allows you to interact with Discord in Node-RED. It works by using 
 All these features are packed into 3 nodes:
 * [discordMessage](https://github.com/Markoudstaal/node-red-contrib-discord-advanced/wiki/discordMessage)
 * [discordMessageManager](https://github.com/Markoudstaal/node-red-contrib-discord-advanced/wiki/discordMessageManager)
+* [discordPermissions](https://github.com/Markoudstaal/node-red-contrib-discord-advanced/wiki/discordPermissions)
 * [discordClient](https://github.com/Markoudstaal/node-red-contrib-discord-advanced/wiki/discordClient)
 
 To find out how to setup the nodes in Node-RED you can head over to the [installation and setup](https://github.com/Markoudstaal/node-red-contrib-discord-advanced/wiki/Installation-and-setup) page.

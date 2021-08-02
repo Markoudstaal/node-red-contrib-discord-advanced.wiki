@@ -6,4 +6,5 @@
 - Nodes
   - [[discordMessage]]
   - [[discordMessageManager]]
+  - [[discordPermissions]]
   - [[discordClient]]
