@@ -30,3 +30,5 @@ Feature requests are very welcome and they can be submitted via the [Discord ser
 
 ## Example bot
 There is an example bot in the [Discord server](https://discord.gg/HPva4sjezt) that shows some basic usage of this node-red package. You can try out the bot in the discord while seeing how it works by adding it to your own flow. To download the JSON to import click [here](https://github.com/Markoudstaal/node-red-contrib-discord-advanced/wiki/nodeBot.json).
+
+[[/images/flow/flow.PNG|Example bot flow]]
