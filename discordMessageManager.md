@@ -18,7 +18,7 @@ These are all the inputs this node takes. Below are specifc examples for use cas
 | `msg.channel` | String or Object | | The channel ID or a channel Object that contains the ID. Required when sending, editing or deleting in a channel. |
 | `msg.user` | String or Object | | The user ID or a user Object that contains the ID. Required when sending a message to a user. |
 | `msg.message` | String or Object | | The message ID or a message Object that contains the ID. Required when editing or deleting a message. |
-| `msg.embeds` | Boolean | | Whether the message being sent or edited is an embed. |
+| `msg.embeds` | Object or Array | | An embed object or an array of embed objects. |
 | `msg.attachments` | String |  | A location to an attachment. Can be online by URL or in the local filesystem. |
 | `msg.timedelay` | Number | | The time in milliseconds to wait before deleting a message. |
 <br/>
