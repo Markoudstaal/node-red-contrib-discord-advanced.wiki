@@ -1,10 +1,18 @@
 - [[Home]]
-  - [Support](https://github.com/Markoudstaal/node-red-contrib-discord-advanced/wiki#support)
-  - [Issues](https://github.com/Markoudstaal/node-red-contrib-discord-advanced/wiki#issues)
-  - [Feature requests](https://github.com/Markoudstaal/node-red-contrib-discord-advanced/wiki#feature-requests)
+  - [Support](../wiki#support)
+  - [Issues](../wiki#issues)
+  - [Feature requests](../wiki#feature-requests)
 - [[Installation and setup]]
 - Nodes
   - [[discordMessage]]
   - [[discordMessageManager]]
   - [[discordPermissions]]
   - [[discordClient]]
+  - [[discordInteraction]]
+- [[Examples]]
+  - [Responding to button and Select Menu](Examples#responding-to-button-and-select-menu)
+  - [Creating components](Examples#creating-components)
+  - [Creating Slash Commands](Examples#creating-slash-commands)
+  - [Responding to commands](Examples#responding-to-commands)
+  - [Creating a thread](Examples#creating-a-thread)
+  - [Setting a bot status](Examples#setting-a-bot-status)

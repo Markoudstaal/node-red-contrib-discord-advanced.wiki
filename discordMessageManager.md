@@ -6,6 +6,7 @@ The discordMessageManager provides multiple ways to interact with messages in Di
 * Edit messages in Discord Channels.
 * Delete messages in Discord Channels.
 * Add attachments to messages.
+* Add components like buttons, text inputs and select menus to messages.
 
 Currently it's not possible to edit or delete private messages. Nor is it possible to add an attachment to a message when editing it.
 
@@ -21,6 +22,7 @@ These are all the inputs this node takes. Below are specifc examples for use cas
 | `msg.embeds` | Object or Array | | An embed object or an array of embed objects. |
 | `msg.attachments` | String |  | A location to an attachment. Can be online by URL or in the local filesystem. |
 | `msg.timedelay` | Number | | The time in milliseconds to wait before deleting a message. |
+| `msg.components` | Array | | An array of component objects. |
 <br/>
 
 ## Sending a message to a channel
@@ -82,3 +84,10 @@ Deleting messages is currently only possible in channel, so it's not possible fo
 | `msg.action` | String | Needs to be set to 'delete'. |
 | `msg.channel` | String or Object | The channel ID or a channel Object of the channel where the message is. |
 | `msg.message` | String or Object | The message ID or a message Object of the message you wish to delete. |
+
+## Sending a component array
+To send buttons, text inputs and select menus you can follow the same procedure as sending a message to a channel or user. However the following changes are required:
+| Input | Type | Description |
+| --- | --- | --- |
+| `msg.components` |  Array | This needs to be an Array of component Objects. Find out how to create this [here](https://discord.com/developers/docs/interactions/message-components). |
+<br/>

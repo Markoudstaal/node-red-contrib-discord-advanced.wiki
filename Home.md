@@ -13,12 +13,13 @@ This package allows you to interact with Discord in Node-RED. It works by using 
 * Allow full control over the BOT by access of the DiscordJS client.
 
 All these features are packed into 3 nodes:
-* [discordMessage](https://github.com/Markoudstaal/node-red-contrib-discord-advanced/wiki/discordMessage)
-* [discordMessageManager](https://github.com/Markoudstaal/node-red-contrib-discord-advanced/wiki/discordMessageManager)
-* [discordPermissions](https://github.com/Markoudstaal/node-red-contrib-discord-advanced/wiki/discordPermissions)
-* [discordClient](https://github.com/Markoudstaal/node-red-contrib-discord-advanced/wiki/discordClient)
+* [discordMessage](discordMessage)
+* [discordMessageManager](discordMessageManager)
+* [discordPermissions](discordPermissions)
+* [discordClient](discordClient)
+* [discordInteraction](discordInteraction)
 
-To find out how to setup the nodes in Node-RED you can head over to the [installation and setup](https://github.com/Markoudstaal/node-red-contrib-discord-advanced/wiki/Installation-and-setup) page.
+To find out how to setup the nodes in Node-RED you can head over to the [installation and setup](Installation-and-setup) page.
 ## Support
 This WIKI will provide most of the documentation needed to setup and use the nodes. If after reading the WIKI you still need support you can find me on [this Discord server](https://discord.gg/HPva4sjezt).
 
@@ -29,6 +30,6 @@ Issues can also be reported via the [Discord server](https://discord.gg/HPva4sje
 Feature requests are very welcome and they can be submitted via the [Discord server](https://discord.gg/HPva4sjezt) too.
 
 ## Example bot
-There is an example bot in the [Discord server](https://discord.gg/HPva4sjezt) that shows some basic usage of this node-red package. You can try out the bot in the discord while seeing how it works by adding it to your own flow. To download the JSON to import click [here](https://github.com/Markoudstaal/node-red-contrib-discord-advanced/wiki/nodeBot.json).
+There is an example bot in the [Discord server](https://discord.gg/HPva4sjezt) that shows some basic usage of this node-red package. You can try out the bot in the discord while seeing how it works by adding it to your own flow. To download the JSON to import click [here](./examples/nodeBot.json).
 
 [[/images/flow/flow.PNG|Example bot flow]]
