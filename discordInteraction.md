@@ -11,8 +11,10 @@ The current features are:
 ## Configuration
 [[/images/discordInteractionDialog.png|Dialog]]
 
-## Interactions time restrictions
-In order to not show errors on commands executions on discord by exceeding the default time to respond to them, the node defers the update and the reply. In the case of buttons and select menu, the node defers the update. In the case of commands, the node replies automatically with a custom message and captures the original message. After that, the node sends it to the flow, in order to edit it in a later moment.
+## Interactions flow
+In order to not show errors on commands executions on discord by exceeding the default time to respond to them, the node defers the update and the reply. In the case of buttons and select menu, the node defers the update. In the case of commands, the node replies automatically with a custom message and captures the original message. After that, the node sends it to the flow, in order to edit it in a later moment in a flow.
+
+[[/images/discordInteraction_flow.png|Flow]]
 
 ## Outputs
 These are the ouputs for each created interaction that this node captures
@@ -23,6 +25,7 @@ These are the ouputs for each created interaction that this node captures
 | `msg.payload.member` | Object | | Information of the guild member, user related |
 | `msg.payload.message` | String  | | Information of the original message where the interaction occurs |
 | `msg.payload.options` | Array | | Array with selected options in the command |
+| `msg.payload.replyMessage` | Object | | Message data for the replied message (Only commands and MessageContextMenu) |
 | `msg.interactionObject` | Object |  | (Optional) Original Interaction Object |
 <br/>
 
