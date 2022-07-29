@@ -54,6 +54,14 @@ const token = flow.get("botToken");
 
 [Full example flow](./examples/respondingToCommands.json)
 
+### Responding to commands with ephemeral response
+[[/images/examples/commandWithEphemeral.png|Flow]]
+In this example, the node replies the command with ephemeral flag and then sends a DM for de confirmation
+[[/images/examples/ephemeral.png|EphemeralResponse]]
+[[/images/examples/echo2DM.png|DM]]
+
+[Full example flow](./examples/commandWithEphemeral.json)
+
 ### Creating a thread
 Using discordClient node, within a function node:
 ```js
