@@ -28,3 +28,8 @@ Issues can also be reported via the [Discord server](https://discord.gg/HPva4sje
 
 ## Feature requests
 Feature requests are very welcome and they can be submitted via the [Discord server](https://discord.gg/HPva4sjezt) too.
+
+## Resources
+
+[Discord Embed Builder Online](https://autocode.com/tools/discord/embed-builder/)
+[DiscordMessageManager Demo](https://www.youtube.com/watch?v=f3wsyjpEkZ4)
