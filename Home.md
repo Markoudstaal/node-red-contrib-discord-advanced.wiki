@@ -31,5 +31,5 @@ Feature requests are very welcome and they can be submitted via the [Discord ser
 
 ## Resources
 
-[Discord Embed Builder Online](https://autocode.com/tools/discord/embed-builder/)
-[DiscordMessageManager Demo](https://www.youtube.com/watch?v=f3wsyjpEkZ4)
+* [Discord Embed Builder Online](https://autocode.com/tools/discord/embed-builder/)
+* [DiscordMessageManager Demo](https://www.youtube.com/watch?v=f3wsyjpEkZ4)
