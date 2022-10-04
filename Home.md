@@ -34,7 +34,7 @@ Issues can also be reported via the [Discord server](https://discord.gg/HPva4sje
 ## Feature requests
 Feature requests are very welcome and they can be submitted via the [Discord server](https://discord.gg/HPva4sjezt) too.
 
-## Example bot
-There is an example bot in the [Discord server](https://discord.gg/HPva4sjezt) that shows some basic usage of this node-red package. You can try out the bot in the discord while seeing how it works by adding it to your own flow. To download the JSON to import click [here](./examples/nodeBot.json).
+## Resources
 
-[[/images/flow/flow.PNG|Example bot flow]]
+* [Discord Embed Builder Online](https://autocode.com/tools/discord/embed-builder/)
+* [DiscordMessageManager Demo](https://www.youtube.com/watch?v=f3wsyjpEkZ4)
