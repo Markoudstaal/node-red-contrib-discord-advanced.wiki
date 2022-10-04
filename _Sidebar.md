@@ -16,3 +16,4 @@
   - [Responding to commands](Examples#responding-to-commands)
   - [Creating a thread](Examples#creating-a-thread)
   - [Setting a bot status](Examples#setting-a-bot-status)
+  - [Reacting to a message](Examples#reacting-to-a-message)
