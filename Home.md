@@ -7,10 +7,15 @@ This package allows you to interact with Discord in Node-RED. It works by using 
 * Receive messages from any Discord servers your BOT is in.
 * Send messages in a specific channel.
 * Send private messages to users.
+* Send and edit embed messages.
 * Add attachments to messages.
-* Edit messages in a channel.
-* Delete messages in a channel.
-* Allow full control over the BOT by access of the DiscordJS client.
+* Edit, reply, delete messages in a channel.
+* React to messages with emojis.
+* Listen for reactions on a message.
+* Listen for interactions on a message button or select menu.
+* Listen for interactions on commands.
+* Get permissions of a specific user.
+* Allow full control over the BOT by access to the DiscordJS client.
 
 All these features are packed into 3 nodes:
 * [discordMessage](discordMessage)

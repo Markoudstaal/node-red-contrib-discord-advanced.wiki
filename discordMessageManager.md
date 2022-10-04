@@ -14,7 +14,7 @@ Currently it's not possible to edit or delete private messages. Nor is it possib
 These are all the inputs this node takes. Below are specifc examples for use cases which also shows what variables are required for that action.
 | Input | Type | Options | Description |
 | --- | --- | --- | --- |
-| `msg.action` |  String | create, edit and delete | The action you wish to perform. When not set create is default. |
+| `msg.action` |  String | create, edit, reply, react and delete | The action you wish to perform. When not set create is default. |
 | `msg.payload` | String | | The string you wish to send or the new content of a message when editing. | 
 | `msg.channel` | String or Object | | The channel ID or a channel Object that contains the ID. Required when sending, editing or deleting in a channel. |
 | `msg.user` | String or Object | | The user ID or a user Object that contains the ID. Required when sending a message to a user. |
@@ -91,3 +91,21 @@ To send buttons, text inputs and select menus you can follow the same procedure 
 | --- | --- | --- |
 | `msg.components` |  Array | This needs to be an Array of component Objects. Find out how to create this [here](https://discord.com/developers/docs/interactions/message-components). |
 <br/>
+
+## Replying a message in a Discord channel
+Replying messages is currently only possible in channel, so it's not possible for private messages. The required variables are:
+| Input | Type |  Description |
+| --- | --- |  --- |
+| `msg.action` | String | Needs to be set to 'reply'. |
+| `msg.payload` | String | The message for the reply. | 
+| `msg.channel` | String or Object | The channel ID or a channel Object of the channel where the message is. |
+| `msg.message` | String or Object | The message ID or a message Object of the message you wish to reply. |
+
+## Reacting to a message in a Discord
+Add a reaction to a message.
+| Input | Type |  Description |
+| --- | --- |  --- |
+| `msg.action` | String | Needs to be set to 'react'. |
+| `msg.payload` | String | Unicode of emoji or custom guild emoji name. | 
+| `msg.channel` | String or Object | The channel ID or a channel Object of the channel where the message is. |
+| `msg.message` | String or Object | The message ID or a message Object of the message you wish to react to. |

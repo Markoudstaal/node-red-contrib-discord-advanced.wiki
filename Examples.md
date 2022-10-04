@@ -1,10 +1,12 @@
-## Some basic examples of using nodes
+## Some basic examples using nodes
 ### Responding to button and select menu
+
 [[/images/examples/buttonMenuSelectInteraction.png|Example]]
 
 [Full example flow](./examples/buttonSelectMenuInteraction.json)
 
 ### Creating components
+
 Adding components to a message creates a interaction between someone and the bot.
 All the components are created inside a Row Component.
 
@@ -50,11 +52,13 @@ const token = flow.get("botToken");
 [Full example flow](./examples/creatingCommands.json)
 
 ### Responding to commands
+
 [[/images/examples/respondingToCommands.png|Flow]]
 
 [Full example flow](./examples/respondingToCommands.json)
 
 ### Responding to commands with ephemeral response
+
 [[/images/examples/commandWithEphemeral.png|Flow]]
 In this example, the node replies the command with ephemeral flag and then sends a DM for de confirmation
 [[/images/examples/ephemeral.png|EphemeralResponse]]
@@ -63,6 +67,7 @@ In this example, the node replies the command with ephemeral flag and then sends
 [Full example flow](./examples/commandWithEphemeral.json)
 
 ### Creating a thread
+
 Using discordClient node, within a function node:
 ```js
 const channelData = msg.discord.channels.cache.get("00000000000"); //Set discord channel id
@@ -76,6 +81,7 @@ return msg
 ```
 
 ### Setting a bot status
+
 Using discordClient node, within a function node:
 ```js
 msg.discord.user.setActivity('your status', {
@@ -85,4 +91,14 @@ msg.discord.user.setActivity('your status', {
 
 msg.status = "success";
 return msg;
+```
+
+### Reacting to a message
+Input for discordMessageManager
+
+```js
+msg.action = 'react';
+msg.payload = '😄';
+msg.message = msg.data.id; // if the messages comes from discordMessage
+msg.channel = msg.channel.id // msg.channel or msg.channel.id works
 ```
