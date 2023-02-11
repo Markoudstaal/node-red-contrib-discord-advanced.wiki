@@ -17,3 +17,4 @@
   - [Creating a thread](Examples#creating-a-thread)
   - [Setting a bot status](Examples#setting-a-bot-status)
   - [Reacting to a message](Examples#reacting-to-a-message)
+  - [Attach an image from disk](Examples#attach-an-image-from-disk)

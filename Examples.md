@@ -102,3 +102,23 @@ msg.payload = '😄';
 msg.message = msg.data.id; // if the messages comes from discordMessage
 msg.channel = msg.channel.id // msg.channel or msg.channel.id works
 ```
+
+### Attach an image from disk
+```js
+msg.embed = {
+    "title": `Toyota Etios`,
+      "description": `Compact Car`,
+      "color": 0x00FFFF,
+      "fields": [
+        {
+          "name": `Type`,
+          "value": `Hatch`
+        }
+      ],
+      "image": {
+        "url": "attachment://etios.jpg"
+      }
+};
+msg.attachments = '/usr/src/node-red/etios.jpg';
+```
+[Full example flow](./examples/embedWithImageFromFile.json)

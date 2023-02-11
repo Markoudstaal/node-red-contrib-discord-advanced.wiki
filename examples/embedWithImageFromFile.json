@@ -1,0 +1,160 @@
+[
+    {
+        "id": "5ac95271f0331ad9",
+        "type": "inject",
+        "z": "4bde5831221f6bb2",
+        "name": "Inject message in channel",
+        "props": [
+            {
+                "p": "channel",
+                "v": "978065385825906748",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "x": 190,
+        "y": 1000,
+        "wires": [
+            [
+                "6a00fa254a2fdd33"
+            ]
+        ]
+    },
+    {
+        "id": "6a00fa254a2fdd33",
+        "type": "http request",
+        "z": "4bde5831221f6bb2",
+        "name": "Dowload Image",
+        "method": "GET",
+        "ret": "bin",
+        "paytoqs": "ignore",
+        "url": "https://media.toyota.com.ar/ca2fd98c-025f-4c9f-8d12-3f07fe75483c.png",
+        "tls": "",
+        "persist": false,
+        "proxy": "",
+        "insecureHTTPParser": false,
+        "authType": "",
+        "senderr": false,
+        "headers": [],
+        "x": 420,
+        "y": 1000,
+        "wires": [
+            [
+                "b2c0fece572d2330"
+            ]
+        ]
+    },
+    {
+        "id": "b2c0fece572d2330",
+        "type": "file",
+        "z": "4bde5831221f6bb2",
+        "name": "",
+        "filename": "./etios.jpg",
+        "filenameType": "str",
+        "appendNewline": true,
+        "createDir": false,
+        "overwriteFile": "false",
+        "encoding": "none",
+        "x": 600,
+        "y": 1000,
+        "wires": [
+            [
+                "d71036c153293414"
+            ]
+        ]
+    },
+    {
+        "id": "d71036c153293414",
+        "type": "function",
+        "z": "4bde5831221f6bb2",
+        "name": "Embed attachment from storage",
+        "func": "msg.embed = {\n    \"title\": `Toyota Etios`,\n      \"description\": `Compact Car`,\n      \"color\": 0x00FFFF,\n      \"fields\": [\n        {\n          \"name\": `Type`,\n          \"value\": `Hatch`\n        }\n      ],\n      \"image\": {\n        \"url\": \"attachment://etios.jpg\"\n      }\n};\nmsg.attachments = '/usr/src/node-red/etios.jpg';\n\nreturn msg;",
+        "outputs": 1,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 830,
+        "y": 1000,
+        "wires": [
+            [
+                "84694451198e17c5",
+                "a1ebbf52dc2cba01"
+            ]
+        ]
+    },
+    {
+        "id": "84694451198e17c5",
+        "type": "discordMessageManager",
+        "z": "4bde5831221f6bb2",
+        "name": "",
+        "channel": "",
+        "token": "",
+        "x": 1110,
+        "y": 1040,
+        "wires": [
+            [
+                "88c14bb69aded602"
+            ]
+        ]
+    },
+    {
+        "id": "88c14bb69aded602",
+        "type": "debug",
+        "z": "4bde5831221f6bb2",
+        "name": "",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 1310,
+        "y": 1040,
+        "wires": []
+    },
+    {
+        "id": "a2ebb8dc6623d2ac",
+        "type": "image",
+        "z": "4bde5831221f6bb2",
+        "name": "",
+        "width": 160,
+        "data": "payload",
+        "dataType": "msg",
+        "thumbnail": true,
+        "active": true,
+        "pass": true,
+        "outputs": 1,
+        "x": 1260,
+        "y": 920,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "a1ebbf52dc2cba01",
+        "type": "file in",
+        "z": "4bde5831221f6bb2",
+        "name": "",
+        "filename": "attachments",
+        "filenameType": "msg",
+        "format": "",
+        "chunk": false,
+        "sendError": false,
+        "encoding": "none",
+        "allProps": false,
+        "x": 1080,
+        "y": 920,
+        "wires": [
+            [
+                "a2ebb8dc6623d2ac"
+            ]
+        ]
+    }
+]
