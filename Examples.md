@@ -197,7 +197,7 @@ msg.role = "905806871225565204";
 ## discordReaction: remove Role
 
 ```js
-msg.action = "set";
+msg.action = "remove";
 msg.user = "759860816857530369";
 msg.guild = "830549562909130803";
 msg.role = "905806871225565204";
