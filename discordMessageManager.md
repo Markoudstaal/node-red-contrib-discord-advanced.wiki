@@ -4,6 +4,8 @@ The discordMessageManager provides multiple ways to interact with messages in Di
 * Send messages to a Discord Channel.
 * Send private messages to users.
 * Edit messages in Discord Channels.
+* React to messages.
+* Publish messages to announcement channel.
 * Delete messages in Discord Channels.
 * Add attachments to messages.
 * Add components like buttons, text inputs and select menus to messages.
@@ -14,13 +16,13 @@ Currently it's not possible to edit or delete private messages. Nor is it possib
 These are all the inputs this node takes. Below are specifc examples for use cases which also shows what variables are required for that action.
 | Input | Type | Options | Description |
 | --- | --- | --- | --- |
-| `msg.action` |  String | create, edit, reply, react and delete | The action you wish to perform. When not set create is default. |
+| `msg.action` |  String | create, edit, reply, react, crosspost and delete | The action you wish to perform. When not set create is default. |
 | `msg.payload` | String | | The string you wish to send or the new content of a message when editing. | 
 | `msg.channel` | String or Object | | The channel ID or a channel Object that contains the ID. Required when sending, editing or deleting in a channel. |
 | `msg.user` | String or Object | | The user ID or a user Object that contains the ID. Required when sending a message to a user. |
 | `msg.message` | String or Object | | The message ID or a message Object that contains the ID. Required when editing or deleting a message. |
 | `msg.embeds` | Object or Array | | An embed object or an array of embed objects. |
-| `msg.attachments` | String |  | A location to an attachment. Can be online by URL or in the local filesystem. |
+| `msg.attachments` | String, Object or Array |  | A location to an attachment. Can be online by URL, an object with a buffer payload or a file in the local filesystem. |
 | `msg.timedelay` | Number | | The time in milliseconds to wait before deleting a message. |
 | `msg.components` | Array | | An array of component objects. |
 <br/>
@@ -35,7 +37,7 @@ To send messages to a Discord channel these variables are required:
 The following variable is optional:
 | Input | Type | Description |
 | --- | --- | --- |
-| `msg.attachments` | String |A location to an attachment. Can be online by URL or in the local filesystem. Can also be an Array of url's. |
+| `msg.attachments` | String, Object or Array | A location to an attachment. Can be online by URL, an object with a buffer payload or a file in the local filesystem. |
 <br/>
 
 ## Sending a message to a user
@@ -46,9 +48,9 @@ To send private messages to a user the following variables are required:
 | `msg.user` | String or Object  | The user ID or a user Object that contains the ID. Required when sending a message to a user. |
 
 The following variable is optional:
-| Input | Type |  Description |
-| --- | --- |  --- |
-| `msg.attachments` | String or Array | A location to an attachment. Can be online by URL or in the local filesystem. Can also be an Array of url's. |
+| Input | Type | Description |
+| --- | --- | --- |
+| `msg.attachments` | String, Object or Array | A location to an attachment. Can be online by URL, an object with a buffer payload or a file in the local filesystem. |
 <br/>
 
 ## Sending an embed message

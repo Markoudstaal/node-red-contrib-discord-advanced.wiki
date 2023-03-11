@@ -1,0 +1,127 @@
+[
+    {
+        "id": "f66ab68062f727fd",
+        "type": "group",
+        "z": "4bde5831221f6bb2",
+        "name": "Attach an array with buffer",
+        "style": {
+            "label": true
+        },
+        "nodes": [
+            "5a5ac7155f04ddfd",
+            "a0e48b7770ee1a25",
+            "1402f9e96b13106c",
+            "5d545bb7eee55b3b",
+            "ff4636ba42679c89"
+        ],
+        "x": 14,
+        "y": 1299,
+        "w": 892,
+        "h": 142
+    },
+    {
+        "id": "5a5ac7155f04ddfd",
+        "type": "inject",
+        "z": "4bde5831221f6bb2",
+        "g": "f66ab68062f727fd",
+        "name": "Inject message in channel",
+        "props": [
+            {
+                "p": "channel",
+                "v": "978065385825906748",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "x": 170,
+        "y": 1340,
+        "wires": [
+            [
+                "a0e48b7770ee1a25"
+            ]
+        ]
+    },
+    {
+        "id": "a0e48b7770ee1a25",
+        "type": "http request",
+        "z": "4bde5831221f6bb2",
+        "g": "f66ab68062f727fd",
+        "name": "Dowload Image",
+        "method": "GET",
+        "ret": "bin",
+        "paytoqs": "ignore",
+        "url": "https://media.toyota.com.ar/ca2fd98c-025f-4c9f-8d12-3f07fe75483c.png",
+        "tls": "",
+        "persist": false,
+        "proxy": "",
+        "insecureHTTPParser": false,
+        "authType": "",
+        "senderr": false,
+        "headers": [],
+        "x": 400,
+        "y": 1340,
+        "wires": [
+            [
+                "1402f9e96b13106c"
+            ]
+        ]
+    },
+    {
+        "id": "1402f9e96b13106c",
+        "type": "function",
+        "z": "4bde5831221f6bb2",
+        "g": "f66ab68062f727fd",
+        "name": "Embed attachment from buffer",
+        "func": "msg.embed = {\n    \"title\": `Toyota Etios`,\n      \"description\": `Compact Car`,\n      \"color\": 0x00FFFF,\n      \"fields\": [\n        {\n          \"name\": `Type`,\n          \"value\": `Hatch`\n        }\n      ],\n      \"image\": {\n        \"url\": \"attachment://etios2.jpg\"\n      }\n};\nmsg.attachments = [{ buffer: msg.payload, name: \"etios2.jpg\"}, \"https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Orange_tabby_cat_sitting_on_fallen_leaves-Hisashi-01A.jpg/800px-Orange_tabby_cat_sitting_on_fallen_leaves-Hisashi-01A.jpg\"];\n\nreturn msg;",
+        "outputs": 1,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 210,
+        "y": 1400,
+        "wires": [
+            [
+                "5d545bb7eee55b3b"
+            ]
+        ]
+    },
+    {
+        "id": "5d545bb7eee55b3b",
+        "type": "discordMessageManager",
+        "z": "4bde5831221f6bb2",
+        "g": "f66ab68062f727fd",
+        "name": "",
+        "channel": "",
+        "token": "",
+        "x": 550,
+        "y": 1400,
+        "wires": [
+            [
+                "ff4636ba42679c89"
+            ]
+        ]
+    },
+    {
+        "id": "ff4636ba42679c89",
+        "type": "debug",
+        "z": "4bde5831221f6bb2",
+        "g": "f66ab68062f727fd",
+        "name": "",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 810,
+        "y": 1400,
+        "wires": []
+    }
+]
