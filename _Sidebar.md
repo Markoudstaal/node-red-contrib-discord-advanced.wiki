@@ -8,6 +8,7 @@
   - [[discordMessageManager]]
   - [[discordPermissions]]
   - [[discordClient]]
+  - [[discordActivity]]
   - [[discordInteraction]]
 - [[Examples]]
   - [Responding to button and Select Menu](Examples#responding-to-button-and-select-menu)

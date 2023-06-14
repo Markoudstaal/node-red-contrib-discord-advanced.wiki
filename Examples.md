@@ -81,14 +81,15 @@ return msg
 
 ## Setting a bot status
 
-Using discordClient node, within a function node:
+Using discordActivity node, within a function node:
 ```js
-msg.discord.user.setActivity('your status', {
- type: 'STREAMING',
- url: 'https://www.twitch.tv/ibai',
-});
-
-msg.status = "success";
+msg = 
+{
+    type: 1,
+    url: "https://www.twitch.tv/ibai",
+    text: "Batman",
+    status: "dnd"
+};
 return msg;
 ```
 
@@ -185,7 +186,7 @@ msg.message = "1077605124064682054";
 msg.action = "crosspost";
 ```
 
-## discordReaction: set Role
+## discordPermission: set Role
 
 ```js
 msg.action = "set";
@@ -194,7 +195,7 @@ msg.guild = "830549562909130803";
 msg.role = "905806871225565204";
 ```
 
-## discordReaction: remove Role
+## discordPermission: remove Role
 
 ```js
 msg.action = "remove";

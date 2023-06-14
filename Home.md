@@ -10,11 +10,13 @@ This package allows you to interact with Discord in Node-RED. It works by using 
 * Send and edit embed messages.
 * Add attachments to messages.
 * Edit, reply, delete messages in a channel.
+* Publish messages to announcements channels.
 * React to messages with emojis.
 * Listen for reactions on a message.
 * Listen for interactions on a message button or select menu.
 * Listen for interactions on commands.
-* Get permissions of a specific user.
+* Set status text and activity of bot
+* Get permissions of a specific user. Add and remove roles.
 * Allow full control over the BOT by access to the DiscordJS client.
 
 All these features are packed into 3 nodes:
@@ -23,6 +25,7 @@ All these features are packed into 3 nodes:
 * [discordPermissions](discordPermissions)
 * [discordClient](discordClient)
 * [discordInteraction](discordInteraction)
+* [discordActivity](discordActivity)
 
 To find out how to setup the nodes in Node-RED you can head over to the [installation and setup](Installation-and-setup) page.
 ## Support
