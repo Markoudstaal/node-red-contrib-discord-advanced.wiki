@@ -1,1 +1,3 @@
-This page will be filled with documentation on this node soon.
+## Introduction
+
+Creates a NodeRed message when a user joins or leaves a guild. The message contains some environmental information abouts these events.
