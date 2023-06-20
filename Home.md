@@ -20,7 +20,7 @@ This package allows you to interact with Discord in Node-RED. It works by using 
 * Change channel's name.
 * Allow full control over the BOT by access to the DiscordJS client.
 
-All these features are packed into 3 nodes:
+All these features are packed into 8 nodes:
 * [discordMessage](discordMessage)
 * [discordMessageManager](discordMessageManager)
 * [discordPermissions](discordPermissions)
