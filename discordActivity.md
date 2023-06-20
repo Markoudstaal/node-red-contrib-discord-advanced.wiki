@@ -17,7 +17,7 @@ The discordActivity lets you set the full presence of the bot.
 | `msg.status` | String  | online, idle, invisible or dnd | User status to be set |
 <br/>
 
-## Example
+## Examples
 
 ```js
 let msg = 
