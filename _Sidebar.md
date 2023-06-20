@@ -10,12 +10,21 @@
   - [[discordClient]]
   - [[discordActivity]]
   - [[discordInteraction]]
+  - [[discordMember]]
+  - [[discordChannelName]]
 - [[Examples]]
   - [Responding to button and Select Menu](Examples#responding-to-button-and-select-menu)
   - [Creating components](Examples#creating-components)
   - [Creating Slash Commands](Examples#creating-slash-commands)
   - [Responding to commands](Examples#responding-to-commands)
+  - [Responding to commands with ephemeral response](Examples#responding-to-commands-with-ephemeral-response)
   - [Creating a thread](Examples#creating-a-thread)
   - [Setting a bot status](Examples#setting-a-bot-status)
   - [Reacting to a message](Examples#reacting-to-a-message)
-  - [Attach an image from disk](Examples#attach-an-image-from-disk)
+  - [Attach an image from disk](Examples#attach-an-image-from-disk) 
+  - [Attach an image from buffer on an embed](Examples#attach-an-image-from-buffer-on-an-embed)
+  - [Attach an array of attachments](Examples#attach-an-array-of-attachments)
+  - [Publish a new message on announcement channel](Examples#publish-a-new-message-on-announcement-channel)
+  - [Publish an existing message on announcement channel](Examples#publish-a-existing-message-on-announcement-channel)
+  - [Set Role with discordPermission](Examples#set-role-with-discordpermission)
+  - [Remove Role with discordPermission](Examples#remove-role-with-discordpermission)

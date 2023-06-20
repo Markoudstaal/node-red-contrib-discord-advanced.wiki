@@ -164,7 +164,7 @@ msg.attachments = [{ buffer: msg.payload, name: "etios2.jpg"}, "https://upload.w
 ```
 [Full example flow](./examples/arrayOfAttachments.json)
 
-## Publish a new message on announcent channel
+## Publish a new message on announcement channel
 
 The channel must be an announcement channel
 
@@ -176,7 +176,7 @@ msg.crosspost = true;
 return msg;
 ```
 
-## Publish an existing message on announcent channel
+## Publish an existing message on announcement channel
 
 The channel must be an announcement channel. The message must exist in this channel and it must not be published
 
@@ -186,7 +186,7 @@ msg.message = "1077605124064682054";
 msg.action = "crosspost";
 ```
 
-## discordPermission: set Role
+## Set Role with discordPermission
 
 ```js
 msg.action = "set";
@@ -195,7 +195,7 @@ msg.guild = "830549562909130803";
 msg.role = "905806871225565204";
 ```
 
-## discordPermission: remove Role
+## Remove Role with discordPermission
 
 ```js
 msg.action = "remove";

@@ -15,8 +15,9 @@ This package allows you to interact with Discord in Node-RED. It works by using 
 * Listen for reactions on a message.
 * Listen for interactions on a message button or select menu.
 * Listen for interactions on commands.
-* Set status text and activity of bot
-* Get permissions of a specific user. Add and remove roles.
+* Set Status text of the Bot
+* Get permissions of a specific user. Add and remove roles. Listen when a user joins or leaves a guild.
+* Change channel's name.
 * Allow full control over the BOT by access to the DiscordJS client.
 
 All these features are packed into 3 nodes:
@@ -26,10 +27,12 @@ All these features are packed into 3 nodes:
 * [discordClient](discordClient)
 * [discordInteraction](discordInteraction)
 * [discordActivity](discordActivity)
+* [discordMember](discordMember)
+* [discordChannelName](discordChannelName)
 
 To find out how to setup the nodes in Node-RED you can head over to the [installation and setup](Installation-and-setup) page.
 ## Support
-This WIKI will provide most of the documentation needed to setup and use the nodes. If after reading the WIKI you still need support you can find me on [this Discord server](https://discord.gg/HPva4sjezt).
+This WIKI will provide most of the documentation needed to setup and use the nodes. If after reading the WIKI you still need support you can find us on [this Discord server](https://discord.gg/HPva4sjezt).
 
 ## Issues
 Issues can also be reported via the [Discord server](https://discord.gg/HPva4sjezt) but it's preferably done via the GitHub Issues which can be found [here](https://github.com/Markoudstaal/node-red-contrib-discord-advanced/issues).
