@@ -12,9 +12,22 @@ The current features are:
 [[/images/discordInteractionDialog.png|Dialog]]
 
 ## Interactions flow
-In order to not show errors on commands executions on discord by exceeding the default time to respond to them, the node defers the update and the reply. In the case of buttons and select menu, the node defers the update. In the case of commands, the node replies automatically with a custom message and captures the original message. After that, the node sends it to the flow, in order to edit it in a later moment in a flow.
+For commands, the node defers the reply. In case of buttons and select menu, the node defers the update. After that, the node sends interaction data to the flow, in order to edit it in a later moment in a flow.
+In order to complete the data flow, you need to complement this node with discordInteractionManager .
 
-[[/images/discordInteraction_flow.png|Flow]]
+[[/images/discordInteraction_flow_v2.png|Flow]]
+
+## Interaction common ways to respond
+| Type | Discord action | Node to use | Steps |
+| --- | --- | --- | --- |
+| `Command Interaction` | Reply | discordMessageManager |  With action="edit" and `msg.payload.message.id` edits message of reply | 
+| `Command Interaction` | Reply | discordInteractionManager |  With action="edit" and `msg.payload.id` (interactionId output from discordInteraction node) edits message of reply. You can edit ephemeral replies. |
+| `Autocomplete Interaction` | Respond Autocomplete | discordInteractionManager |  With action="respondAutocomplete" and `msg.payload.id` (interactionId output from discordInteraction node) respond with choices |  
+| `Component Interaction` | Update | discordMessageManager | With action="edit" and `msg.payload.message.id` edits original message |
+| `Component Interaction` | Reply  | discordInteractionManager | * With action="edit" and `msg.payload.id` (interactionId output from discordInteraction node) edits message of reply <br> * With action="edit" and `msg.payload.message.interaction.id` edits original message, if the message comes from a reply (message where the component is). |
+<br/>
+
+> **Important Notes:** Command interactions (Slash commands, Message context menu) only can **reply**. For Component interactions you can choose **to update** or **to reply**. This impacts on the nodes you need to use after capturing the interaction. 
 
 ## Outputs
 These are the ouputs for each created interaction that this node captures
@@ -25,7 +38,6 @@ These are the ouputs for each created interaction that this node captures
 | `msg.payload.member` | Object | | Information of the guild member, user related |
 | `msg.payload.message` | String  | | Information of the original message where the interaction occurs |
 | `msg.payload.options` | Array | | Array with selected options in the command |
-| `msg.payload.replyMessage` | Object | | Message data for the replied message (Only commands and MessageContextMenu) |
 | `msg.interactionObject` | Object |  | (Optional) Original Interaction Object |
 <br/>
 
