@@ -2,11 +2,11 @@
 
 The discordInteraction node listens for interactions inside discord. 
 The current features are:
-* Listen only a specified type of interaction (button, select menu, slash command, message context menu) or all.
-* Listen for a specified `command_name` or `custom_id` on a interaction, or a set of them.
-* Set a message for reply a command and continue a flow
+* Listen only a specific type of interaction (button, select menu, slash command, message context menu, autocomplete) or all.
+* Listen for a specific `command_name` or `custom_id` on a interaction, or a set of them.
 * Obtain slash commands selected options.
 * Obtain select menu selected options.
+* Choose between two behaviors when you are listening components interactions: update or reply.
 
 ## Configuration
 [[/images/discordInteractionDialog.png|Dialog]]
