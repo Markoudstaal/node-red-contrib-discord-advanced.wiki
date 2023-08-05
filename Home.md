@@ -20,17 +20,30 @@ This package allows you to interact with Discord in Node-RED. It works by using 
 * Change channel's name.
 * Allow full control over the BOT by access to the DiscordJS client.
 
-All these features are packed into 8 nodes:
+All these features are packed into 9 nodes:
 * [discordMessage](discordMessage)
 * [discordMessageManager](discordMessageManager)
 * [discordPermissions](discordPermissions)
 * [discordClient](discordClient)
 * [discordInteraction](discordInteraction)
+* [discordInteractionManager](discordInteractionManager)
 * [discordActivity](discordActivity)
 * [discordMember](discordMember)
 * [discordChannelName](discordChannelName)
 
 To find out how to setup the nodes in Node-RED you can head over to the [installation and setup](Installation-and-setup) page.
+
+## Key migration points from 3.4.x to 3.5.0
+### Native behavior of discord interactions
+When a command is sent by an user, discord displays messages like "Bot is thinking...". Versions < 3.4 of node-red-contrib-discord-advanced manage this interaction by replying with a default text message.
+From 3.5.0, this library always defers replies and updates, keeping in memory the reference to the interaction in order to interact moments later within the flow with the new node discordInteractionManager.
+
+### Replacing discordMessageManager for discordInteractionManager
+Now all interactions are replied with discordInteractionManager node, so there are several scenarios for having in mind. This is a breaking change. It's mandatory to take a look on examples to prevent breaking flows.
+
+[Examples](www.link.com)
+
+
 ## Support
 This WIKI will provide most of the documentation needed to setup and use the nodes. If after reading the WIKI you still need support you can find us on [this Discord server](https://discord.gg/HPva4sjezt).
 

@@ -13,11 +13,6 @@
   - [[discordMember]]
   - [[discordChannelName]]
 - [[Examples]]
-  - [Responding to button and Select Menu](Examples#responding-to-button-and-select-menu)
-  - [Creating components](Examples#creating-components)
-  - [Creating Slash Commands](Examples#creating-slash-commands)
-  - [Responding to commands](Examples#responding-to-commands)
-  - [Responding to commands with ephemeral response](Examples#responding-to-commands-with-ephemeral-response)
   - [Creating a thread](Examples#creating-a-thread)
   - [Setting a bot status](Examples#setting-a-bot-status)
   - [Reacting to a message](Examples#reacting-to-a-message)
@@ -28,3 +23,10 @@
   - [Publish an existing message on announcement channel](Examples#publish-a-existing-message-on-announcement-channel)
   - [Set Role with discordPermission](Examples#set-role-with-discordpermission)
   - [Remove Role with discordPermission](Examples#remove-role-with-discordpermission)
+- [[Interaction Examples]]
+  - [Responding to button and Select Menu](Interaction-Examples#responding-to-button-and-select-menu)
+  - [Creating components](Interaction-Examples#creating-components)
+  - [Creating Slash Commands](Interaction-Examples#creating-slash-commands)
+  - [Responding to commands](Interaction-Examples#responding-to-commands)
+  - [Responding to commands with ephemeral response](Interaction-Examples#responding-to-commands-with-ephemeral-response)
+  

@@ -1,0 +1,66 @@
+## Creating Slash Commands
+
+Pre-settings: You have to set this flow variables in order to use it
+```js
+const clientId = flow.get("clientId");
+const guildId = flow.get("guildId");
+const token = flow.get("botToken");
+```
+[[/images/examples/slashCommands.png|Flow]]
+[[/images/examples/discordCreateAccountExample.png|Discord]]
+
+[Full example flow](./examples/creatingCommands.json)
+
+## Responding to button and select menu
+
+[[/images/examples/buttonMenuSelectInteraction.png|Example]]
+
+[Full example flow](./examples/buttonSelectMenuInteraction.json)
+
+## Creating components
+
+Adding components to a message creates a interaction between someone and the bot.
+All the components are created inside a Row Component.
+
+* Button component
+```json
+[
+    {
+        "type": 1,
+        "components": [
+            {
+                "type": 2,
+                "label": "Option 1",
+                "style": 3,
+                "custom_id": "click_opt1"
+            },
+            {
+                "type": 2,
+                "label": "Option 2",
+                "style": 4,
+                "custom_id": "click_opt2"
+            }
+        ]
+    }
+]
+```
+* Flow adding components
+[[/images/examples/creatingComponents.png|Example]]
+[[/images/examples/buttonExample.png|Example]]
+
+[Full example flow](./examples/creatingComponents.json)
+
+## Responding to commands
+
+[[/images/examples/respondingToCommands.png|Flow]]
+
+[Full example flow](./examples/respondingToCommands.json)
+
+## Responding to commands with ephemeral response
+
+[[/images/examples/commandWithEphemeral.png|Flow]]
+In this example, the node replies the command with ephemeral flag and then sends a DM for de confirmation
+[[/images/examples/ephemeral.png|EphemeralResponse]]
+[[/images/examples/echo2DM.png|DM]]
+
+[Full example flow](./examples/commandWithEphemeral.json)
