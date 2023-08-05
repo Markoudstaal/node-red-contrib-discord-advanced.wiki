@@ -17,7 +17,7 @@ In order to complete the data flow, you need to complement this node with discor
 
 [[/images/discordInteraction_flow_v2.png|Flow]]
 
-## Interaction common ways to respond
+## Interactions: common ways to respond
 | Type | Discord action | Node to use | Steps |
 | --- | --- | --- | --- |
 | `Command Interaction` | Reply | discordMessageManager |  With action="edit" and `msg.payload.message.id` edits message of reply | 
