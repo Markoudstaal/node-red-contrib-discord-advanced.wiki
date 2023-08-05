@@ -1,127 +1,174 @@
 [
     {
-        "id": "e2e8b84b4c2888d3",
-        "type": "discordMessageManager",
-        "z": "f6f2187d.f17ca8",
-        "name": "",
-        "channel": "",
-        "token": "",
-        "x": 750,
-        "y": 680,
-        "wires": [
-            [
-                "644d832076a1b4df"
-            ]
-        ]
-    },
-    {
-        "id": "898ae628b4296992",
-        "type": "function",
-        "z": "f6f2187d.f17ca8",
-        "name": "Edit original message",
-        "func": "let newMessage = {};\nnewMessage.payload = `Thanks for clicking option *${msg.payload.customId}*, <@!${msg.payload.user.id}>`;\nnewMessage.action = \"edit\";\nnewMessage.message = msg.payload.message.id;\nnewMessage.channel = msg.payload.message.channelId;\n\nreturn newMessage;",
-        "outputs": 1,
-        "noerr": 0,
-        "initialize": "",
-        "finalize": "",
-        "libs": [],
-        "x": 480,
-        "y": 640,
-        "wires": [
-            [
-                "e2e8b84b4c2888d3"
-            ]
-        ]
-    },
-    {
-        "id": "644d832076a1b4df",
-        "type": "debug",
-        "z": "f6f2187d.f17ca8",
-        "name": "",
-        "active": false,
-        "tosidebar": true,
-        "console": false,
-        "tostatus": false,
-        "complete": "true",
-        "targetType": "full",
-        "statusVal": "",
-        "statusType": "auto",
-        "x": 990,
-        "y": 680,
-        "wires": []
-    },
-    {
-        "id": "153571b3cd04ff78",
+        "id": "653680fa75bf1fca",
         "type": "discordInteraction",
-        "z": "f6f2187d.f17ca8",
-        "name": "Menu Selected Interaction",
-        "token": "",
-        "interactionType": "selectMenu",
-        "custom_id": "class_select_1",
-        "commandResponse": "",
-        "interactionObject": false,
-        "x": 210,
-        "y": 700,
-        "wires": [
-            [
-                "edd5bfac50a6e20b",
-                "0a20329bcc50d154"
-            ]
-        ]
-    },
-    {
-        "id": "edd5bfac50a6e20b",
-        "type": "function",
-        "z": "f6f2187d.f17ca8",
-        "name": "Edit original message",
-        "func": "let newMessage = {};\nnewMessage.payload = `Thanks for selecting options *${msg.payload.values.join(\", \")}*, <@!${msg.payload.user.id}>`;\nnewMessage.action = \"edit\";\nnewMessage.message = msg.payload.message.id;\nnewMessage.channel = msg.payload.message.channelId;\n\nreturn newMessage;",
-        "outputs": 1,
-        "noerr": 0,
-        "initialize": "",
-        "finalize": "",
-        "libs": [],
-        "x": 480,
-        "y": 700,
-        "wires": [
-            [
-                "e2e8b84b4c2888d3"
-            ]
-        ]
-    },
-    {
-        "id": "5bc45799f6c36255",
-        "type": "discordInteraction",
-        "z": "f6f2187d.f17ca8",
-        "name": "Button Interaction",
+        "z": "ee8066c7e5f4a392",
+        "name": "Button Interaction option1",
         "token": "",
         "interactionType": "button",
-        "custom_id": "click_opt1,click_opt2",
+        "custom_id": "click_opt1",
         "commandResponse": "",
         "interactionObject": false,
-        "x": 220,
-        "y": 640,
+        "ephemeral": false,
+        "responseType": "reply",
+        "x": 130,
+        "y": 360,
         "wires": [
             [
-                "898ae628b4296992",
-                "0a20329bcc50d154"
+                "31371305b08a08df",
+                "bfa8a9cd9f74a5d5",
+                "db69b30385a94bb7"
             ]
         ]
     },
     {
-        "id": "0a20329bcc50d154",
-        "type": "debug",
-        "z": "f6f2187d.f17ca8",
+        "id": "31371305b08a08df",
+        "type": "function",
+        "z": "ee8066c7e5f4a392",
+        "name": "Edit reply",
+        "func": "let newMessage = {};\nnewMessage.action = \"edit\";\nnewMessage.payload = {\n    \"content\": `Thanks for clicking option *${msg.payload.customId}*, <@!${msg.payload.user.id}>`,\n    \"embed\": {\n        \"title\": `Toyota Etios`,\n        \"description\": `Compact Car`,\n        \"color\": 0x00FFFF,\n        \"fields\": [\n        {\n            \"name\": `Type`,\n            \"value\": `Hatch`\n        }]\n    }\n};\n\nnewMessage.interactionId = msg.payload.id;\nreturn newMessage;",
+        "outputs": 1,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 340,
+        "y": 360,
+        "wires": [
+            [
+                "7195f9ac2cea8654"
+            ]
+        ]
+    },
+    {
+        "id": "7195f9ac2cea8654",
+        "type": "discordInteractionManager",
+        "z": "ee8066c7e5f4a392",
         "name": "",
+        "token": "",
+        "x": 600,
+        "y": 360,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "bfa8a9cd9f74a5d5",
+        "type": "function",
+        "z": "ee8066c7e5f4a392",
+        "name": "EditReply original interaction",
+        "func": "let newMessage = {};\nnewMessage.payload = {\n    content: \"Deleted\",\n    components: []\n};\nnewMessage.interactionId = msg.payload.message.interaction.id;\nreturn newMessage;",
+        "outputs": 1,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 400,
+        "y": 480,
+        "wires": [
+            [
+                "a46c65a59ab2ece4"
+            ]
+        ]
+    },
+    {
+        "id": "a46c65a59ab2ece4",
+        "type": "discordInteractionManager",
+        "z": "ee8066c7e5f4a392",
+        "name": "",
+        "token": "",
+        "x": 680,
+        "y": 480,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "db69b30385a94bb7",
+        "type": "debug",
+        "z": "ee8066c7e5f4a392",
+        "name": "debug 14",
         "active": true,
         "tosidebar": true,
         "console": false,
         "tostatus": false,
-        "complete": "true",
-        "targetType": "full",
+        "complete": "false",
         "statusVal": "",
         "statusType": "auto",
-        "x": 470,
-        "y": 600,
+        "x": 360,
+        "y": 540,
         "wires": []
+    },
+    {
+        "id": "4606835f6e815b08",
+        "type": "comment",
+        "z": "ee8066c7e5f4a392",
+        "name": "Interaction: reply buttom interaction",
+        "info": "",
+        "x": 420,
+        "y": 320,
+        "wires": []
+    },
+    {
+        "id": "1309aa38f956357c",
+        "type": "comment",
+        "z": "ee8066c7e5f4a392",
+        "name": "Interaction: delete buttoms from first reply",
+        "info": "",
+        "x": 440,
+        "y": 440,
+        "wires": []
+    },
+    {
+        "id": "1b70aeaea2657335",
+        "type": "discordInteraction",
+        "z": "ee8066c7e5f4a392",
+        "name": "Button Interaction option 2",
+        "token": "",
+        "interactionType": "button",
+        "custom_id": "click_opt2",
+        "commandResponse": "",
+        "interactionObject": false,
+        "ephemeral": false,
+        "responseType": "update",
+        "x": 130,
+        "y": 600,
+        "wires": [
+            [
+                "f4ab1c891d6b04c8"
+            ]
+        ]
+    },
+    {
+        "id": "f4ab1c891d6b04c8",
+        "type": "function",
+        "z": "ee8066c7e5f4a392",
+        "name": "Edit reply",
+        "func": "let newMessage = {};\nnewMessage.payload = `Thanks for clicking option *${msg.payload.customId}*, <@!${msg.payload.user.id}>`;\nnewMessage.action = \"edit\";\nnewMessage.message = msg.payload.message.id;\nnewMessage.channel = msg.payload.message.channelId;\n// newMessage.components = msg.payload.message.components\n// newMessage.components[0].components[1].label = \"Label editado 2\";\n\nreturn newMessage;",
+        "outputs": 1,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 360,
+        "y": 600,
+        "wires": [
+            [
+                "3959e2b5f2991020"
+            ]
+        ]
+    },
+    {
+        "id": "3959e2b5f2991020",
+        "type": "discordMessageManager",
+        "z": "ee8066c7e5f4a392",
+        "name": "",
+        "channel": "",
+        "token": "",
+        "x": 630,
+        "y": 600,
+        "wires": [
+            []
+        ]
     }
 ]

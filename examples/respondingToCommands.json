@@ -1,97 +1,45 @@
 [
     {
-        "id": "d4ec417b2cb6073e",
-        "type": "discordInteraction",
-        "z": "f6f2187d.f17ca8",
-        "name": "Bookmark message",
-        "token": "",
-        "interactionType": "messageContextMenu",
-        "custom_id": "Bookmark",
-        "commandResponse": "Command in proccess, wait a moment...",
-        "interactionObject": false,
-        "x": 230,
-        "y": 800,
-        "wires": [
-            [
-                "12bff637aaea1c2e",
-                "109979d07e67cd74"
-            ]
-        ]
-    },
-    {
-        "id": "f3edb38d84faa715",
+        "id": "12ea24efa9928ba3",
         "type": "function",
-        "z": "f6f2187d.f17ca8",
-        "name": "Create new Message for the reply",
-        "func": "let newMessage = {};\nnewMessage.payload = `<@!${msg.payload.user.id}>, Thanks for using command *${msg.payload.commandName}*`;\nnewMessage.channel = msg.payload.channelId;\nreturn newMessage;",
+        "z": "ee8066c7e5f4a392",
+        "name": "EditReply with components on ephemeral",
+        "func": "let newMessage = {};\nnewMessage.payload = {\n    content: \"Select an option\",\n    components:  \n    [\n       \n             {\n                \"type\": 1,\n                \"components\": [\n                    {\n                        \"type\": 2,\n                        \"label\": \"Option 1\",\n                        \"style\": 3,\n                        \"custom_id\": \"click_opt1\"\n                    },\n                    {\n                        \"type\": 2,\n                        \"label\": \"Option 2\",\n                        \"style\": 4,\n                        \"custom_id\": \"click_opt2\"\n                    }\n                ]\n\n            }\n    ]\n};\nnewMessage.interactionId = msg.payload.id;\nreturn newMessage;",
         "outputs": 1,
         "noerr": 0,
         "initialize": "",
         "finalize": "",
         "libs": [],
-        "x": 520,
-        "y": 860,
+        "x": 440,
+        "y": 200,
         "wires": [
             [
-                "4a50b6b3066a7f6a"
+                "c7b2608111ca0e1a"
             ]
         ]
     },
     {
-        "id": "4a50b6b3066a7f6a",
-        "type": "discordMessageManager",
-        "z": "f6f2187d.f17ca8",
-        "name": "",
-        "channel": "",
-        "token": "",
-        "x": 830,
-        "y": 840,
-        "wires": [
-            [
-                "0002dfee5ebe8603"
-            ]
-        ]
-    },
-    {
-        "id": "21ade64ae341af01",
+        "id": "43955ee961751c78",
         "type": "discordInteraction",
-        "z": "f6f2187d.f17ca8",
-        "name": "echo1 Slash Command",
+        "z": "ee8066c7e5f4a392",
+        "name": "echo2 Slash Command",
         "token": "",
         "interactionType": "command",
-        "custom_id": "echo1",
+        "custom_id": "echo2",
         "commandResponse": "Command in proccess, wait a moment...",
-        "interactionObject": true,
-        "x": 220,
-        "y": 860,
+        "interactionObject": false,
+        "ephemeral": false,
+        "responseType": "update",
+        "x": 150,
+        "y": 200,
         "wires": [
-            [
-                "f3edb38d84faa715",
-                "109979d07e67cd74"
-            ]
+            []
         ]
     },
     {
-        "id": "0002dfee5ebe8603",
+        "id": "db6b87a5a0dc0b28",
         "type": "debug",
-        "z": "f6f2187d.f17ca8",
-        "name": "",
-        "active": false,
-        "tosidebar": true,
-        "console": false,
-        "tostatus": false,
-        "complete": "true",
-        "targetType": "full",
-        "statusVal": "",
-        "statusType": "auto",
-        "x": 1050,
-        "y": 840,
-        "wires": []
-    },
-    {
-        "id": "109979d07e67cd74",
-        "type": "debug",
-        "z": "f6f2187d.f17ca8",
+        "z": "ee8066c7e5f4a392",
         "name": "",
         "active": true,
         "tosidebar": true,
@@ -101,65 +49,42 @@
         "targetType": "full",
         "statusVal": "",
         "statusType": "auto",
-        "x": 450,
-        "y": 1000,
+        "x": 950,
+        "y": 200,
         "wires": []
     },
     {
-        "id": "12bff637aaea1c2e",
-        "type": "function",
-        "z": "f6f2187d.f17ca8",
-        "name": "Edit original reply",
-        "func": "let newMessage = {};\nnewMessage.payload = `<@!${msg.payload.user.id}>, message bookmarked`;\nnewMessage.action = \"edit\";\nnewMessage.message = msg.payload.replyMessage.id;\nnewMessage.channel = msg.payload.channelId;\n\nreturn newMessage;",
-        "outputs": 1,
-        "noerr": 0,
-        "initialize": "",
-        "finalize": "",
-        "libs": [],
-        "x": 490,
-        "y": 800,
-        "wires": [
-            [
-                "4a50b6b3066a7f6a"
-            ]
-        ]
-    },
-    {
-        "id": "2baba829f5f3618e",
-        "type": "discordInteraction",
-        "z": "f6f2187d.f17ca8",
-        "name": "CreateAccount Slash Command",
+        "id": "c7b2608111ca0e1a",
+        "type": "discordInteractionManager",
+        "z": "ee8066c7e5f4a392",
+        "name": "",
         "token": "",
-        "interactionType": "command",
-        "custom_id": "createaccount",
-        "commandResponse": "Creating account...",
-        "interactionObject": true,
-        "x": 190,
-        "y": 940,
+        "x": 760,
+        "y": 200,
         "wires": [
             [
-                "51ec93329438f0cd",
-                "109979d07e67cd74"
+                "db6b87a5a0dc0b28"
             ]
         ]
     },
     {
-        "id": "51ec93329438f0cd",
-        "type": "function",
-        "z": "f6f2187d.f17ca8",
-        "name": "Edit original reply",
-        "func": "let newMessage = {};\nconsole.log(\"hola\");\nconst optionString = msg.interactionObject.options.getString('email');\nnewMessage.payload = `<@!${msg.payload.user.id}>, Account created for email ${optionString}`;\nnewMessage.action = \"edit\";\nnewMessage.message = msg.payload.replyMessage.id;\nnewMessage.channel = msg.payload.channelId;\n\nreturn newMessage;",
-        "outputs": 1,
-        "noerr": 0,
-        "initialize": "",
-        "finalize": "",
-        "libs": [],
-        "x": 510,
-        "y": 940,
-        "wires": [
-            [
-                "4a50b6b3066a7f6a"
-            ]
-        ]
+        "id": "d8fe23c66cc9d248",
+        "type": "comment",
+        "z": "ee8066c7e5f4a392",
+        "name": "Reply automatically",
+        "info": "",
+        "x": 230,
+        "y": 160,
+        "wires": []
+    },
+    {
+        "id": "4a30510bcb295f34",
+        "type": "comment",
+        "z": "ee8066c7e5f4a392",
+        "name": "Interaction: Edit reply with components",
+        "info": "",
+        "x": 730,
+        "y": 160,
+        "wires": []
     }
 ]
