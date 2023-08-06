@@ -1,77 +1,53 @@
 [
     {
-        "id": "91d88700352b89d4",
-        "type": "discordInteraction",
-        "z": "4bde5831221f6bb2",
-        "name": "echo2 command ephemeral",
-        "token": "",
-        "interactionType": "command",
-        "custom_id": "echo2",
-        "commandResponse": "Command in proccess, wait a Direct Message",
-        "interactionObject": true,
-        "ephemeral": true,
-        "x": 200,
-        "y": 1380,
-        "wires": [
-            [
-                "8616c95a54f1b988"
-            ]
-        ]
-    },
-    {
-        "id": "8616c95a54f1b988",
+        "id": "1f3cbcbebe334090",
         "type": "function",
-        "z": "4bde5831221f6bb2",
-        "name": "Send DM to user",
-        "func": "let newMessage = {};\nnewMessage.user = msg.payload.user.id;\nnewMessage.payload = {};\nnewMessage.payload.content = `<@!${msg.payload.user.id}>, Thanks for using command *${msg.payload.commandName}*`;\nreturn newMessage;",
+        "z": "ee8066c7e5f4a392",
+        "name": "EditReply with components on ephemeral",
+        "func": "let newMessage = {};\nnewMessage.payload = {\n    \"content\": \"This is embed message\",\n    \"embed\": {\n        \"title\": `Toyota Etios`,\n        \"description\": `Compact Car`,\n        \"color\": 0x00FFFF,\n        \"fields\": [\n        {\n            \"name\": `Type`,\n            \"value\": `Hatch`\n        }]\n    }\n};\n\nnewMessage.interactionId = msg.payload.id;\nreturn newMessage;",
         "outputs": 1,
         "noerr": 0,
         "initialize": "",
         "finalize": "",
-        "libs": [
-            {
-                "var": "discordjs",
-                "module": "discord.js"
-            }
-        ],
-        "x": 470,
-        "y": 1380,
+        "libs": [],
+        "x": 480,
+        "y": 800,
         "wires": [
             [
-                "59154e8ccee0f648"
+                "f1fb89df7d00e30e"
             ]
         ]
     },
     {
-        "id": "59154e8ccee0f648",
-        "type": "discordMessageManager",
-        "z": "4bde5831221f6bb2",
-        "name": "",
-        "channel": "",
+        "id": "5dde07359f5af458",
+        "type": "discordInteraction",
+        "z": "ee8066c7e5f4a392",
+        "name": "echo2 Slash Command",
         "token": "",
-        "x": 710,
-        "y": 1380,
+        "interactionType": "command",
+        "custom_id": "echo2",
+        "commandResponse": "Executing",
+        "interactionObject": false,
+        "ephemeral": true,
+        "responseType": "update",
+        "x": 160,
+        "y": 800,
         "wires": [
             [
-                "2d4f5a776ac62f0f"
+                "1f3cbcbebe334090"
             ]
         ]
     },
     {
-        "id": "2d4f5a776ac62f0f",
-        "type": "debug",
-        "z": "4bde5831221f6bb2",
+        "id": "f1fb89df7d00e30e",
+        "type": "discordInteractionManager",
+        "z": "ee8066c7e5f4a392",
         "name": "",
-        "active": true,
-        "tosidebar": true,
-        "console": false,
-        "tostatus": false,
-        "complete": "true",
-        "targetType": "full",
-        "statusVal": "",
-        "statusType": "auto",
-        "x": 910,
-        "y": 1380,
-        "wires": []
+        "token": "",
+        "x": 800,
+        "y": 800,
+        "wires": [
+            []
+        ]
     }
 ]
