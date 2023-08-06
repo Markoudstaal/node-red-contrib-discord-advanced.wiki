@@ -10,6 +10,7 @@
   - [[discordClient]]
   - [[discordActivity]]
   - [[discordInteraction]]
+  - [[discordInteractionManager]]
   - [[discordMember]]
   - [[discordChannelName]]
 - [[Examples]]
