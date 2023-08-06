@@ -9,13 +9,7 @@ const token = flow.get("botToken");
 [[/images/examples/slashCommands.png|Flow]]
 [[/images/examples/discordCreateAccountExample.png|Discord]]
 
-[Full example flow](./examples/creatingCommands.json)
-
-## Responding to button and select menu
-
-[[/images/examples/buttonMenuSelectInteraction.png|Example]]
-
-[Full example flow](./examples/buttonSelectMenuInteraction.json)
+[Flow example](./examples/creatingCommands.json)
 
 ## Creating components
 
@@ -48,19 +42,39 @@ All the components are created inside a Row Component.
 [[/images/examples/creatingComponents.png|Example]]
 [[/images/examples/buttonExample.png|Example]]
 
-[Full example flow](./examples/creatingComponents.json)
+[Flow example](./examples/creatingComponents.json)
+
+## Responding to button and select menu
+
+[[/images/examples/buttonMenuSelectInteraction.png|Example]]
+
+[Flow example](./examples/buttonSelectMenuInteraction.json)
+
 
 ## Responding to commands
 
 [[/images/examples/respondingToCommands.png|Flow]]
 
-[Full example flow](./examples/respondingToCommands.json)
+[Flow example](./examples/respondingToCommands.json)
 
 ## Responding to commands with ephemeral response
 
 [[/images/examples/commandWithEphemeral.png|Flow]]
-In this example, the node replies the command with ephemeral flag and then sends a DM for de confirmation
+In this example, the node replies the command with ephemeral flag and then edits it.
 [[/images/examples/ephemeral.png|EphemeralResponse]]
 [[/images/examples/echo2DM.png|DM]]
 
-[Full example flow](./examples/commandWithEphemeral.json)
+[Flow example](./examples/commandWithEphemeral.json)
+
+## Responding to autocomplete
+
+[[/images/examples/autocomplete.png|Flow]]
+
+```js
+let newMessage = {};
+newMessage.action = "respondAutocomplete";
+newMessage.autoCompleteChoices = ["Juan", "Javier", "Hernan"];
+newMessage.interactionId = msg.payload.id;
+return newMessage;
+```
+[Flow example](./examples/autcomplete.json)

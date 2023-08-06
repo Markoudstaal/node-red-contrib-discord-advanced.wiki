@@ -1,0 +1,53 @@
+[
+    {
+        "id": "2f364357bdc482ef",
+        "type": "discordInteraction",
+        "z": "ee8066c7e5f4a392",
+        "name": "echo3 autocomplete",
+        "token": "",
+        "interactionType": "autoComplete",
+        "custom_id": "echo3",
+        "commandResponse": "Command in proccess, wait a moment...",
+        "interactionObject": false,
+        "ephemeral": true,
+        "responseType": "update",
+        "x": 150,
+        "y": 700,
+        "wires": [
+            [
+                "96fedf602b17f4b6"
+            ]
+        ]
+    },
+    {
+        "id": "96fedf602b17f4b6",
+        "type": "function",
+        "z": "ee8066c7e5f4a392",
+        "name": "Respond Autocomplete",
+        "func": "let newMessage = {};\nnewMessage.action = \"respondAutocomplete\";\nnewMessage.autoCompleteChoices = [\"Juan\", \"Javier\", \"Hernan\"];\nnewMessage.interactionId = msg.payload.id;\nreturn newMessage;",
+        "outputs": 1,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 410,
+        "y": 700,
+        "wires": [
+            [
+                "1c77888977cccd8b"
+            ]
+        ]
+    },
+    {
+        "id": "1c77888977cccd8b",
+        "type": "discordInteractionManager",
+        "z": "ee8066c7e5f4a392",
+        "name": "",
+        "token": "",
+        "x": 770,
+        "y": 700,
+        "wires": [
+            []
+        ]
+    }
+]

@@ -75,7 +75,7 @@ msg.embed = {
 };
 msg.attachments = { buffer: msg.payload, name: "etios2.jpg"};
 ```
-[Full example flow](./examples/embedWithBufferAttachment.json)
+[Flow example](./examples/embedWithBufferAttachment.json)
 
 
 ## Attach an array of attachments
@@ -96,7 +96,7 @@ msg.embed = {
 };
 msg.attachments = [{ buffer: msg.payload, name: "etios2.jpg"}, "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Orange_tabby_cat_sitting_on_fallen_leaves-Hisashi-01A.jpg/800px-Orange_tabby_cat_sitting_on_fallen_leaves-Hisashi-01A.jpg"];
 ```
-[Full example flow](./examples/arrayOfAttachments.json)
+[Flow example](./examples/arrayOfAttachments.json)
 
 ## Publish a new message on announcement channel
 
