@@ -11,7 +11,7 @@ The current features are:
 ## Configuration
 
 <p align="center" width="100%">
-  [[/images/discordInteractionDialog.png|Dialog]]
+  <img width="80%" style="margin-left:15px;" src="/Markoudstaal/node-red-contrib-discord-advanced/wiki/images/discordInteractionDialog.png">
 </p>
 
 
