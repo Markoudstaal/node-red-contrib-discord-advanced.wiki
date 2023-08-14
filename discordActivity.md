@@ -3,10 +3,13 @@
 The discordActivity lets you set the full presence of the bot. 
 [Discord.js setPresence()](https://discord.js.org/#/docs/discord.js/main/class/ClientUser?scrollTo=setPresence)
 
+<p align="center" width="100%" >
+  <img width="80%" style="margin-left:15px;" src="/Markoudstaal/node-red-contrib-discord-advanced/wiki/images/discordActivity.png">
+</p>
+<p align="center" width="100%" >
+  <img width="35%" style="margin-left:15px;" src="/Markoudstaal/node-red-contrib-discord-advanced/wiki/images/discordActivityOnDiscord.png">
+</p>
 
-[[/images/discordActivity.png|Flow]]
-
-[[/images/discordActivityOnDiscord.png|Status]]
 
 ## Inputs
 | Input | Type | Options | Description |
