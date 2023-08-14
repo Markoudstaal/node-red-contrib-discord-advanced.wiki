@@ -6,8 +6,10 @@ const clientId = flow.get("clientId");
 const guildId = flow.get("guildId");
 const token = flow.get("botToken");
 ```
-[[/images/examples/slashCommands.png|Flow]]
-[[/images/examples/discordCreateAccountExample.png|Discord]]
+<p align="center" width="100%" >
+  <img width="70%" style="margin-left:15px;" src="/Markoudstaal/node-red-contrib-discord-advanced/wiki/images/examples/slashCommands.png">
+  <img width="70%" src="/Markoudstaal/node-red-contrib-discord-advanced/wiki/images/examples/discordCreateAccountExample.png">
+</p>
 
 [Flow example](./examples/creatingCommands.json)
 
@@ -39,14 +41,20 @@ All the components are created inside a Row Component.
 ]
 ```
 * Flow adding components
-[[/images/examples/creatingComponents.png|Example]]
-[[/images/examples/buttonExample.png|Example]]
+<p align="center" width="100%" >
+  <img width="70%" style="margin-left:15px;" src="/Markoudstaal/node-red-contrib-discord-advanced/wiki/images/examples/creatingComponents.png">  
+</p>
+<p align="center" width="100%" >
+  <img src="/Markoudstaal/node-red-contrib-discord-advanced/wiki/images/examples/buttonExample.png">
+</p>
 
 [Flow example](./examples/creatingComponents.json)
 
 ## Responding to button and select menu
 
-[[/images/examples/buttonMenuSelectInteraction.png|Example]]
+<p align="center" >
+  [[/images/examples/buttonMenuSelectInteraction.png|Example]]
+</p>
 
 [Flow example](./examples/buttonSelectMenuInteraction.json)
 
