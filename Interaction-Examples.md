@@ -7,8 +7,8 @@ const guildId = flow.get("guildId");
 const token = flow.get("botToken");
 ```
 <p align="center" width="100%" >
-  <img width="70%" style="margin-left:15px;" src="/Markoudstaal/node-red-contrib-discord-advanced/wiki/images/examples/slashCommands.png">
-  <img width="70%" src="/Markoudstaal/node-red-contrib-discord-advanced/wiki/images/examples/discordCreateAccountExample.png">
+  <img width="80%" style="margin-left:15px;" src="/Markoudstaal/node-red-contrib-discord-advanced/wiki/images/examples/slashCommands.png">
+  <img width="80%" src="/Markoudstaal/node-red-contrib-discord-advanced/wiki/images/examples/discordCreateAccountExample.png">
 </p>
 
 [Flow example](./examples/creatingCommands.json)
@@ -42,7 +42,7 @@ All the components are created inside a Row Component.
 ```
 * Flow adding components
 <p align="center" width="100%" >
-  <img width="70%" style="margin-left:15px;" src="/Markoudstaal/node-red-contrib-discord-advanced/wiki/images/examples/creatingComponents.png">  
+  <img width="80%" style="margin-left:15px;" src="/Markoudstaal/node-red-contrib-discord-advanced/wiki/images/examples/creatingComponents.png">  
 </p>
 <p align="center" width="100%" >
   <img src="/Markoudstaal/node-red-contrib-discord-advanced/wiki/images/examples/buttonExample.png">
@@ -53,7 +53,7 @@ All the components are created inside a Row Component.
 ## Responding to button and select menu
 
 <p align="center" >
-  [[/images/examples/buttonMenuSelectInteraction.png|Example]]
+  <img width="80%" style="margin-left:15px;" src="/Markoudstaal/node-red-contrib-discord-advanced/wiki/images/examples/buttonMenuSelectInteraction.png">  
 </p>
 
 [Flow example](./examples/buttonSelectMenuInteraction.json)
@@ -61,22 +61,32 @@ All the components are created inside a Row Component.
 
 ## Responding to commands
 
-[[/images/examples/respondingToCommands.png|Flow]]
+<p align="center" >
+  <img width="80%" style="margin-left:15px;" src="/Markoudstaal/node-red-contrib-discord-advanced/wiki/images/examples/respondingToCommands.png">  
+</p>
 
 [Flow example](./examples/respondingToCommands.json)
 
 ## Responding to commands with ephemeral response
 
-[[/images/examples/commandWithEphemeral.png|Flow]]
+<p align="center">
+  <img width="80%" style="margin-left:15px;" src="/Markoudstaal/node-red-contrib-discord-advanced/wiki/images/examples/commandWithEphemeral.png">  
+</p>
+
 In this example, the node replies the command with ephemeral flag and then edits it.
+<p align="center">
 [[/images/examples/ephemeral.png|EphemeralResponse]]
+</p>
+<p align="center">
 [[/images/examples/echo2DM.png|DM]]
+</p>
 
 [Flow example](./examples/commandWithEphemeral.json)
 
 ## Responding to autocomplete
-
-[[/images/examples/autocomplete.png|Flow]]
+<p align="center">
+  <img width="80%" style="margin-left:15px;" src="/Markoudstaal/node-red-contrib-discord-advanced/wiki/images/examples/autocomplete.png">
+</p>
 
 ```js
 let newMessage = {};
