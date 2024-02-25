@@ -9,13 +9,19 @@ The current features are:
 * Choose between two behaviors when you are listening components interactions: update or reply.
 
 ## Configuration
-[[/images/discordInteractionDialog.png|Dialog]]
+
+<p align="center" width="100%">
+  <img width="80%" style="margin-left:15px;" src="/Markoudstaal/node-red-contrib-discord-advanced/wiki/images/discordInteractionDialog.png">
+</p>
+
 
 ## Interactions flow
 For commands, the node defers the reply. In case of buttons and select menu, the node defers the update. After that, the node sends interaction data to the flow, in order to edit it in a later moment in a flow.
 In order to complete the data flow, you need to complement this node with discordInteractionManager .
 
-[[/images/discordInteraction_flow_v2.png|Flow]]
+<p align="center" width="100%">
+  [[/images/discordInteraction_flow_v2.png|Flow]]
+</p>
 
 ## Interactions: common ways to respond
 | Type | Discord action | Node to use | Steps |
