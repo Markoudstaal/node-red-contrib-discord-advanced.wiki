@@ -30,8 +30,13 @@ All these features are packed into 9 nodes:
 * [discordActivity](discordActivity)
 * [discordMember](discordMember)
 * [discordChannelName](discordChannelName)
+* [discordTyping](discordTyping)
 
 To find out how to setup the nodes in Node-RED you can head over to the [installation and setup](Installation-and-setup) page.
+
+## Privileged Intents
+
+[[/images/privileged_intents.png|Intents]]
 
 ## Key migration points from 3.4.x to 3.5.0
 ### Native behavior of discord interactions
