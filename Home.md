@@ -31,6 +31,9 @@ All these features are packed into 9 nodes:
 * [discordMember](discordMember)
 * [discordChannelName](discordChannelName)
 * [discordTyping](discordTyping)
+* [discordGuildManager](discordGuildManager) (Unreleased)
+* [discordEventManager](discordEventManager) (Unreleased)
+* [discordCommandManager](discordCommandManager) (Unreleased)
 
 To find out how to setup the nodes in Node-RED you can head over to the [installation and setup](Installation-and-setup) page.
 
