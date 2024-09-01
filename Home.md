@@ -19,6 +19,9 @@ This package allows you to interact with Discord in Node-RED. It works by using 
 * Get permissions of a specific user. Add and remove roles. Listen when a user joins or leaves a guild.
 * Change channel's name.
 * Allow full control over the BOT by access to the DiscordJS client.
+* Create, update, delete and get Application commands.
+* Create, delete and get events.
+* Obtain info and change name of a guild.
 
 All these features are packed into 9 nodes:
 * [discordMessage](discordMessage)
@@ -31,9 +34,9 @@ All these features are packed into 9 nodes:
 * [discordMember](discordMember)
 * [discordChannelName](discordChannelName)
 * [discordTyping](discordTyping)
-* [discordGuildManager](discordGuildManager) (Unreleased)
-* [discordEventManager](discordEventManager) (Unreleased)
-* [discordCommandManager](discordCommandManager) (Unreleased)
+* [discordGuildManager](discordGuildManager) 
+* [discordEventManager](discordEventManager)
+* [discordCommandManager](discordCommandManager)
 
 To find out how to setup the nodes in Node-RED you can head over to the [installation and setup](Installation-and-setup) page.
 
@@ -64,4 +67,5 @@ Feature requests are very welcome and they can be submitted via the [Discord ser
 ## Resources
 
 * [Discord Embed Builder Online](https://autocode.com/tools/discord/embed-builder/)
+* [Rauf's Slash Command Generator](https://rauf.wtf/slash/)
 * [DiscordMessageManager Demo](https://www.youtube.com/watch?v=f3wsyjpEkZ4)

@@ -1,17 +1,6 @@
 ## Creating Slash Commands
 
-Pre-settings: You have to set this flow variables in order to use it
-```js
-const clientId = flow.get("clientId");
-const guildId = flow.get("guildId");
-const token = flow.get("botToken");
-```
-<p align="center" width="100%" >
-  <img width="80%" style="margin-left:15px;" src="/Markoudstaal/node-red-contrib-discord-advanced/wiki/images/examples/slashCommands.png">
-  <img width="80%" src="/Markoudstaal/node-red-contrib-discord-advanced/wiki/images/examples/discordCreateAccountExample.png">
-</p>
-
-[Flow example](./examples/creatingCommands.json)
+Please refer to [discordCommandManager](discordCommandManager)
 
 ## Creating components
 
