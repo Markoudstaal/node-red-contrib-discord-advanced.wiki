@@ -6,13 +6,16 @@
 - Nodes
   - [[discordMessage]]
   - [[discordMessageManager]]
+  - [[discordGuildManager]]
+  - [[discordChannelName]]
+  - [[discordMember]]
   - [[discordPermissions]]
   - [[discordClient]]
-  - [[discordActivity]]
+  - [[discordCommandManager]]
   - [[discordInteraction]]
-  - [[discordInteractionManager]]
-  - [[discordMember]]
-  - [[discordChannelName]]
+  - [[discordInteractionManager]]  
+  - [[discordActivity]]
+  - [[discordEventManager]]
 - [[Examples]]
   - [Creating a thread](Examples#creating-a-thread)
   - [Setting a bot status](Examples#setting-a-bot-status)
@@ -30,4 +33,6 @@
   - [Creating Slash Commands](Interaction-Examples#creating-slash-commands)
   - [Responding to commands](Interaction-Examples#responding-to-commands)
   - [Responding to commands with ephemeral response](Interaction-Examples#responding-to-commands-with-ephemeral-response)
+  - [Responding to autocomplete](Interaction-Examples#responding-to-autocomplete)
+  
   
