@@ -73,6 +73,9 @@ In this example, the node replies the command with ephemeral flag and then edits
 [Flow example](./examples/commandWithEphemeral.json)
 
 ## Responding to autocomplete
+Autocomplete commands has two parts. The first one is to respond when discord filters options when the command was not fired.
+The second one is when option is selected and command is fired.
+
 <p align="center">
   <img width="80%" style="margin-left:15px;" src="/Markoudstaal/node-red-contrib-discord-advanced/wiki/images/examples/autocomplete.png">
 </p>

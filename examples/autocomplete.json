@@ -1,5 +1,43 @@
 [
     {
+        "id": "21db6b02dd1c6a30",
+        "type": "debug",
+        "z": "ee8066c7e5f4a392",
+        "name": "debug 17",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 340,
+        "y": 1680,
+        "wires": []
+    },
+    {
+        "id": "f58d3ec39779b60b",
+        "type": "discordInteraction",
+        "z": "ee8066c7e5f4a392",
+        "name": "echo3",
+        "token": "",
+        "interactionType": "command",
+        "custom_id": "echo3",
+        "commandResponse": "Command in proccess, wait a moment...",
+        "interactionObject": true,
+        "ephemeral": false,
+        "responseType": "update",
+        "commandResponseType": "defersReply",
+        "x": 150,
+        "y": 1640,
+        "wires": [
+            [
+                "305021a333b0335e",
+                "21db6b02dd1c6a30"
+            ]
+        ]
+    },
+    {
         "id": "2f364357bdc482ef",
         "type": "discordInteraction",
         "z": "ee8066c7e5f4a392",
@@ -11,8 +49,9 @@
         "interactionObject": false,
         "ephemeral": true,
         "responseType": "update",
+        "commandResponseType": "defersReply",
         "x": 150,
-        "y": 700,
+        "y": 1580,
         "wires": [
             [
                 "96fedf602b17f4b6"
@@ -31,7 +70,7 @@
         "finalize": "",
         "libs": [],
         "x": 410,
-        "y": 700,
+        "y": 1580,
         "wires": [
             [
                 "1c77888977cccd8b"
@@ -45,9 +84,38 @@
         "name": "",
         "token": "",
         "x": 770,
-        "y": 700,
+        "y": 1580,
         "wires": [
             []
+        ]
+    },
+    {
+        "id": "13741d64cd0a24ce",
+        "type": "comment",
+        "z": "ee8066c7e5f4a392",
+        "name": "only 3 seconds to respond autocomplete",
+        "info": "",
+        "x": 420,
+        "y": 1540,
+        "wires": []
+    },
+    {
+        "id": "305021a333b0335e",
+        "type": "function",
+        "z": "ee8066c7e5f4a392",
+        "name": "Edit interaction",
+        "func": "let newMessage = {};\nconsole.log(\"hola\");\nconst optionString = msg.payload.options._hoistedOptions[0].value;\nnewMessage.payload = `Selected option ${optionString}`;\n\nnewMessage.action = \"edit\";\nnewMessage.interactionId = msg.payload.id;\n\nreturn newMessage;",
+        "outputs": 1,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 386.1621398925781,
+        "y": 1638.4912109375,
+        "wires": [
+            [
+                "1c77888977cccd8b"
+            ]
         ]
     }
 ]

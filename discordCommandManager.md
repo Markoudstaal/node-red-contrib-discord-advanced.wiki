@@ -69,6 +69,41 @@ msg.commands =  {
 return msg;
 ```
 
+### Creating a command with autocomplete
+
+```js
+msg.action = "set";
+msg.commands =  {
+    "name": "echo3",
+    "description": "Search discordjs.guide!",
+    "options": [
+      {
+        "name": "query",
+        "description": "Phrase to search for",
+        "type": 3, // Represents STRING input
+        "autocomplete": true
+      }
+    ]
+  };
+
+return msg;
+```
+
+### Creating a command type MESSAGE
+
+A UI-based command that shows up when you right click or tap on a message [Application command types](https://discord.com/developers/docs/interactions/application-commands#application-command-object-application-command-types)
+
+```js
+msg.action = "set";
+msg.commands = {
+    "name": "Bookmark",
+    "type": 3 
+};
+
+return msg;
+```
+
+
 ### Delete a command from a guild
 ```js
 msg.action = "delete";
@@ -95,3 +130,4 @@ return msg;
 
 * [Rauf's Slash Command Generator](https://rauf.wtf/slash/)
 * [Application Commands Discord API](https://discord.com/developers/docs/interactions/application-commands#slash-commands-example-slash-command)
+* [Application command Types](https://discord.com/developers/docs/interactions/application-commands#application-command-object-application-command-types)
