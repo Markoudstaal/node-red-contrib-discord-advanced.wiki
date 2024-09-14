@@ -84,4 +84,4 @@ newMessage.autoCompleteChoices = ["Juan", "Javier", "Hernan"];
 newMessage.interactionId = msg.payload.id;
 return newMessage;
 ```
-[Flow example](./examples/autcomplete.json)
+[Flow example](./examples/autocomplete.json)
